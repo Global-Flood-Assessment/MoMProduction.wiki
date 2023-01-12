@@ -23,6 +23,11 @@ The output is [pfaf_id, Total_population, VIIRS_impact_population, VIIRS_impact_
 * Runtime storage requirement is low (<100 Mb)
 * It takes several minutes to finish 
 ### 2.2 Code delivery:
-The main computing code has been fully tested in [ModelofModel](https://github.com/Global-Flood-Assessment/ModelOfModels), it is ready to be integrated with MoMProduction. The testing on IU server can be done in this month.
+The main computing code has been fully tested in [ModelofModel](https://github.com/Global-Flood-Assessment/ModelOfModels), it is ready to be integrated with MoMProduction. The testing on IU server can be done in this month.  
 **This function can be turned off in configuration.**
+
+## 3. What's Next
+1. Improve DFO data processing: finally, the official document [MODIS NRT Global Flood Product](https://www.earthdata.nasa.gov/learn/find-data/near-real-time/modis-nrt-global-flood-product)
+2. Simplify MoM workflow: most of intermediate MoM outputs are not necessary any more
+3. Simplify the job schedule with the new workflow.
 
