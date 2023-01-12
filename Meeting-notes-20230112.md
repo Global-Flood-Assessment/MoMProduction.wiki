@@ -23,6 +23,6 @@ The output is [pfaf_id, Total_population, VIIRS_impact_population, VIIRS_impact_
 * Runtime storage requirement is low (<100 Mb)
 * It takes several minutes to finish 
 ### 2.2 Code delivery:
-The main computing code has been fully tested in [ModelofModel](https://github.com/Global-Flood-Assessment/ModelOfModels), it is ready to be integrated with MoMProduction.
+The main computing code has been fully tested in [ModelofModel](https://github.com/Global-Flood-Assessment/ModelOfModels), it is ready to be integrated with MoMProduction. The testing on IU server can be done in this month.
 **This function can be turned off in configuration.**
 
