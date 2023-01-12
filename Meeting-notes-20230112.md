@@ -27,7 +27,7 @@ The main computing code has been fully tested in [ModelofModel](https://github.c
 **This function can be turned off in configuration.**
 
 ## 3. What's Next
-1. Improve DFO data processing: finally, the official document [MODIS NRT Global Flood Product](https://www.earthdata.nasa.gov/learn/find-data/near-real-time/modis-nrt-global-flood-product)
-2. Simplify MoM workflow: most of intermediate MoM outputs are not necessary any more
-3. Simplify the job schedule with the new workflow.
+1. Simplify MoM workflow: most of intermediate MoM outputs are not necessary any more
+2. Build the job scheduler with the new workflow: a timetable for each job
+3. Improve DFO data processing: finally, the official document [MODIS NRT Global Flood Product](https://www.earthdata.nasa.gov/learn/find-data/near-real-time/modis-nrt-global-flood-product)
 
