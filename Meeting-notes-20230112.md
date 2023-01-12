@@ -18,7 +18,24 @@ The new feature aims to improve VIIRS results with the 100m resolution world pop
 2. Overly VIIRS images on the pre-generated population image for each watershed.
 3. Count the population directly impacted by flood.
 4. [optional] add the outputs back to MoM output.  
-The output is [pfaf_id, Total_population, VIIRS_impact_population, VIIRS_impact_percentage]
+
+The output is [pfaf_id, Totalpop, VIIRS_impactpop, VIIRS_impactpop_percent]  
+
+Sample output for 2022122606:  
+```
+|pfaf_id|Totalpop|VIIRS_impactpop|VIIRS_impactpop_percent|  
+|-------|--------|---------------|-----------------------|  
+|172560 |98949   |11156          |11.27                  |  
+|172810 |300753  |26023          |8.65                   |  
+|172823 |1576    |87             |5.52                   |  
+|112111 |1132711 |38868          |3.43                   |  
+|115423 |708     |30             |4.24                   |  
+|115425 |6864    |597            |8.70                   |  
+|117107 |18789   |2889           |15.38                  |  
+|172557 |25899   |4536           |17.51                  |  
+|172581 |19254   |12004          |62.35                  |  
+...
+```
 ### 2.1 Computing resource requirement:
 * 7GB 100m population images 
 * Runtime storage requirement is low (<100 Mb)
