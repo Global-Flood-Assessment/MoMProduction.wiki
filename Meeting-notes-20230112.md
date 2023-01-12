@@ -18,5 +18,9 @@ The new feature aims to improve VIIRS results with the 100m resolution world pop
 2. Overly VIIRS images on the pre-generated population image for each watershed
 3. Count the population directly impacted by flood
 The output is [pfaf_id, Total_population, VIIRS_impact_population, VIIRS_impact_percentage]
-
-
+### 2.1 Computing resource requirement:
+* 7GB 100m population images 
+* Runtime storage requirement is low (<100 Mb)
+* It takes several minutes to finish 
+### 2.2 Code delivery:
+The core computing code has been fully tested in [ModelofModel](https://github.com/Global-Flood-Assessment/ModelOfModels),
