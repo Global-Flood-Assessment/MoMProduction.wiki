@@ -14,9 +14,10 @@ All the fixes are in [branch meta_issue50](https://github.com/Global-Flood-Asses
 
 ## 2. VIIRS + World Population (new feature)
 The new feature aims to improve VIIRS results with the 100m resolution world population data. [VIIRS and Population Data](https://github.com/Global-Flood-Assessment/ModelOfModels/blob/master/VIIRS%2BMOM/VIIRS_Pop_Example.ipynb) demonstrates the basic workflow:
-1. Identify the watersheds flagged by VIIRS (Flag = 3 in MoM output)
-2. Overly VIIRS images on the pre-generated population image for each watershed
-3. Count the population directly impacted by flood
+1. Identify the watersheds flagged by VIIRS (Flag = 3 in MoM output).
+2. Overly VIIRS images on the pre-generated population image for each watershed.
+3. Count the population directly impacted by flood.
+4. [optional] add the outputs back to MoM output.  
 The output is [pfaf_id, Total_population, VIIRS_impact_population, VIIRS_impact_percentage]
 ### 2.1 Computing resource requirement:
 * 7GB 100m population images 
@@ -24,7 +25,7 @@ The output is [pfaf_id, Total_population, VIIRS_impact_population, VIIRS_impact_
 * It takes several minutes to finish 
 ### 2.2 Code delivery:
 The main computing code has been fully tested in [ModelofModel](https://github.com/Global-Flood-Assessment/ModelOfModels), it is ready to be integrated with MoMProduction. The testing on IU server can be done this month.  
-**This function can be turned off in configuration.**
+**This function is not an essential part of MoM, and can be turned off in configuration.**
 
 ## 3. What's Next
 1. Simplify MoM workflow: most of intermediate MoM outputs are not necessary any more
