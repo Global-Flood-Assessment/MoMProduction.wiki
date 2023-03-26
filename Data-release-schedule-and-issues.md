@@ -9,7 +9,9 @@ VIIRS: update once every night, starting from UTC-18:00, it may drag into the ne
 
 DFO: update once every night, as late as UTC-23:00 ~ 24:00 for all the tiles
 
-HWRF: every six hours with the uncertainty of rainfall data (at least 6 hours delay), or no data release at all
+HWRF: every six hours with the uncertainty of rainfall data (at least 6 hours delay), or no data release at all   
+[NCEP Operational HWRF Forcasting System](https://www.emc.ncep.noaa.gov/gc_wmb/vxt/HWRF/index.php)
+
 
 # History of Issues
 So far, we have seen the issues from each data source:
